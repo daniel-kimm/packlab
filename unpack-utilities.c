@@ -33,9 +33,9 @@ void parse_header(uint8_t* input_data, size_t input_len, packlab_config_t* confi
   // Set the is_valid field of config to false if the header is invalid
   // or input_len (length of the input_data) is shorter than expected
 
- config->is_valid = false;
+  config->is_valid = false;
 
- if (input_len < 20) {
+  if (input_len < 20) {
     return;
   }
 
@@ -112,7 +112,14 @@ uint16_t lfsr_step(uint16_t oldstate) {
   // Calculate the new LFSR state given previous state
   // Return the new LFSR state
 
-  return 0;
+  uint16_t b0 = (oldstate >> 0) & 1;
+  uint16_t b6 = (oldstate >> 6) & 1;
+  uint16_t b9 = (oldstate >> 9) & 1;
+  uint16_t b13 = (oldstate >> 13) & 1;
+
+  uint16_t new_bit = (uint16_t)(b0 ^ b6 ^ b9 ^ b13);
+  uint16_t newstate = (oldstate >> 1) | (uint16_t)(new_bit << 15);
+  return newstate;
 }
 
 void decrypt_data(uint8_t* input_data, size_t input_len,
@@ -125,7 +132,7 @@ void decrypt_data(uint8_t* input_data, size_t input_len,
   // Step the LFSR once before encrypting data
   // Apply psuedorandom number with an XOR in little-endian order
   // Beware: input_data may be an odd number of bytes
-
+  
 }
 
 size_t decompress_data(uint8_t* input_data, size_t input_len,
