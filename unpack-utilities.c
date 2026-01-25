@@ -132,7 +132,18 @@ void decrypt_data(uint8_t* input_data, size_t input_len,
   // Step the LFSR once before encrypting data
   // Apply psuedorandom number with an XOR in little-endian order
   // Beware: input_data may be an odd number of bytes
-  
+
+  uint16_t lfsr_state = encryption_key;
+  lfsr_state = lfsr_step(lfsr_state);
+
+  for(size_t i = 0; i < input_len; i++) {
+    if (i % 2 == 0) {
+      output_data[i] = input_data[i] ^ (uint8_t)(lfsr_state & 0xFF);
+    } else {
+      output_data[i] = input_data[i] ^ (uint8_t)(lfsr_state);
+      lfsr_state = lfsr_step(lfsr_state);
+    }
+  }
 }
 
 size_t decompress_data(uint8_t* input_data, size_t input_len,
