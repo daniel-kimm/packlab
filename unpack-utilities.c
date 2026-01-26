@@ -140,7 +140,7 @@ void decrypt_data(uint8_t* input_data, size_t input_len,
     if (i % 2 == 0) {
       output_data[i] = input_data[i] ^ (uint8_t)(lfsr_state & 0xFF);
     } else {
-      output_data[i] = input_data[i] ^ (uint8_t)(lfsr_state);
+      output_data[i] = input_data[i] ^ (uint8_t)((lfsr_state >> 8) & 0xFF);
       lfsr_state = lfsr_step(lfsr_state);
     }
   }
@@ -153,8 +153,34 @@ size_t decompress_data(uint8_t* input_data, size_t input_len,
   // TODO
   // Decompress input_data and write result to output_data
   // Return the length of the decompressed data
+  
+  int count = 0;
 
-  return 0;
+  for(size_t i = 0; i < input_len; i++) {
+    if (input_data[i] != 0x07) {
+      output_data[count] = input_data[i];
+      count++;
+    } else if (i != (input_len - 1) && input_data[i] == 0x07) {
+      uint8_t dict_idx = 0;
+      uint8_t repeat_count = 0;
+      dict_idx = (input_data[i + 1] >> 0) & 0x0F;
+      repeat_count = (input_data[i + 1] >> 4) & 0x0F;
+      if (dict_idx == 0 && repeat_count == 0) {
+        output_data[count] = 0x07;
+        count++;
+      } else {
+        for (size_t j = 0; j < repeat_count; j++) {
+          output_data[count] = dictionary_data[dict_idx];
+          count++;
+        }
+      }
+      i++;
+    } else if (i == (input_len - 1) && input_data[i] == 0x07) {
+      output_data[count] = input_data[i];
+      count++;
+    }
+  }
+  return count;
 }
 
 void join_float_array(uint8_t* input_signfrac, size_t input_len_bytes_signfrac,
@@ -166,6 +192,21 @@ void join_float_array(uint8_t* input_signfrac, size_t input_len_bytes_signfrac,
   // into one output stream of floating point data
   // Output bytes are in little-endian order
 
+  // read bytes in
+  for (size_t i = 0; i < input_len_bytes_exp; i++){
+    uint8_t b0 = input_signfrac[i*3];
+    uint8_t b1 = input_signfrac[i*3+1];
+    uint8_t b2 = input_signfrac[i*3+2];
+    uint32_t signfrac = (b0 << 0) | (b1 << 8) | (b2 << 16);
+    uint32_t exponent = input_exp[i];
+    uint32_t floating_point = ((signfrac >> 23) << 31) | (exponent << 23) | (signfrac & 0x7FFFFF);
+
+    // output data
+    output_data[i*4] = floating_point & 0xFF;
+    output_data[i*4+1] = (floating_point >> 8) & 0xFF;
+    output_data[i*4+2] = (floating_point >> 16) & 0xFF;
+    output_data[i*4+3] = (floating_point >> 24) & 0xFF;
+  }
 }
 /* End of mandatory implementation. */
 

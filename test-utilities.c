@@ -102,7 +102,6 @@ int example_test(void) {
   return 0;
 }
 
-
 int main(void) {
 
   // Test the LFSR implementation
