@@ -191,23 +191,35 @@ void join_float_array(uint8_t* input_signfrac, size_t input_len_bytes_signfrac,
   // Combine two streams of bytes, one with signfrac data and one with exp data,
   // into one output stream of floating point data
   // Output bytes are in little-endian order
+  
+  size_t num_floats = input_len_bytes_signfrac / 3;
 
-  // read bytes in
-  for (size_t i = 0; i < input_len_bytes_exp; i++){
-    uint8_t b0 = input_signfrac[i*3];
-    uint8_t b1 = input_signfrac[i*3+1];
-    uint8_t b2 = input_signfrac[i*3+2];
-    uint32_t signfrac = (b0 << 0) | (b1 << 8) | (b2 << 16);
-    uint32_t exponent = input_exp[i];
-    uint32_t floating_point = ((signfrac >> 23) << 31) | (exponent << 23) | (signfrac & 0x7FFFFF);
+  if (output_len_bytes < num_floats * 4) {
+    return;
+  }
 
-    // output data
-    output_data[i*4] = floating_point & 0xFF;
-    output_data[i*4+1] = (floating_point >> 8) & 0xFF;
-    output_data[i*4+2] = (floating_point >> 16) & 0xFF;
-    output_data[i*4+3] = (floating_point >> 24) & 0xFF;
+  for (size_t i = 0; i < num_floats; i++) {
+      uint8_t frac_b0 = input_signfrac[i*3];
+      uint8_t frac_b1 = input_signfrac[i*3 + 1];
+      uint8_t frac_b2 = input_signfrac[i*3 + 2];
+
+      uint32_t sign = (frac_b2 >> 7) & 0x1;          // MSB of 3rd byte
+      uint32_t fraction = ((uint32_t)(frac_b2 & 0x7F) << 16) | 
+                    ((uint32_t)frac_b1 << 8) | 
+                    (uint32_t)frac_b0;
+      uint32_t exponent = input_exp[i];
+
+      uint32_t float_bits = (sign << 31) | (exponent << 23) | fraction;
+
+      // write little-endian to output
+      output_data[i*4]     = float_bits & 0xFF;
+      output_data[i*4 + 1] = (float_bits >> 8) & 0xFF;
+      output_data[i*4 + 2] = (float_bits >> 16) & 0xFF;
+      output_data[i*4 + 3] = (float_bits >> 24) & 0xFF;
+
   }
 }
+
 /* End of mandatory implementation. */
 
 /* Extra credit */
