@@ -1,120 +1,480 @@
-good	test_rand_single.pl	1244	19	
-good	test_rand_single.pl	1244	19	-c
-good	test_rand_single.pl	1244	19	-e
-good	test_rand_single.pl	1244	19	-k
-good	test_rand_single.pl	1244	19	-c -e
-good	test_rand_single.pl	1244	19	-c -k
-good	test_rand_single.pl	1244	19	-e -k
-good	test_rand_single.pl	1244	19	-c -e -k
-good	test_rand_single.pl	1244	19	-f
-good	test_rand_single.pl	1244	19	-f -c
-good	test_rand_single.pl	1244	19	-f -e
-good	test_rand_single.pl	1244	19	-f -k
-good	test_rand_single.pl	1244	19	-f -c -e
-good	test_rand_single.pl	1244	19	-f -c -k
-good	test_rand_single.pl	1244	19	-f -e -k
-good	test_rand_single.pl	1244	19	-f -c -e -k
-BAD	test_rand_single.pl	1244	19	-g
-BAD	test_rand_single.pl	1244	19	-g -c
-BAD	test_rand_single.pl	1244	19	-g -e
-BAD	test_rand_single.pl	1244	19	-g -k
-BAD	test_rand_single.pl	1244	19	-g -c -e
-BAD	test_rand_single.pl	1244	19	-g -c -k
-BAD	test_rand_single.pl	1244	19	-g -e -k
-BAD	test_rand_single.pl	1244	19	-g -c -e -k
-good	test_rand_single.pl	1245	15	
-good	test_rand_single.pl	1245	15	-c
-good	test_rand_single.pl	1245	15	-e
-good	test_rand_single.pl	1245	15	-k
-good	test_rand_single.pl	1245	15	-c -e
-good	test_rand_single.pl	1245	15	-c -k
-good	test_rand_single.pl	1245	15	-e -k
-good	test_rand_single.pl	1245	15	-c -e -k
-good	test_rand_single.pl	1245	15	-f
-good	test_rand_single.pl	1245	15	-f -c
-good	test_rand_single.pl	1245	15	-f -e
-good	test_rand_single.pl	1245	15	-f -k
-good	test_rand_single.pl	1245	15	-f -c -e
-good	test_rand_single.pl	1245	15	-f -c -k
-good	test_rand_single.pl	1245	15	-f -e -k
-good	test_rand_single.pl	1245	15	-f -c -e -k
-BAD	test_rand_single.pl	1245	15	-g
-BAD	test_rand_single.pl	1245	15	-g -c
-BAD	test_rand_single.pl	1245	15	-g -e
-BAD	test_rand_single.pl	1245	15	-g -k
-BAD	test_rand_single.pl	1245	15	-g -c -e
-BAD	test_rand_single.pl	1245	15	-g -c -k
-BAD	test_rand_single.pl	1245	15	-g -e -k
-BAD	test_rand_single.pl	1245	15	-g -c -e -k
-good	test_rand_single.pl	1246	25	
-good	test_rand_single.pl	1246	25	-c
-good	test_rand_single.pl	1246	25	-e
-good	test_rand_single.pl	1246	25	-k
-good	test_rand_single.pl	1246	25	-c -e
-good	test_rand_single.pl	1246	25	-c -k
-good	test_rand_single.pl	1246	25	-e -k
-good	test_rand_single.pl	1246	25	-c -e -k
-good	test_rand_single.pl	1246	25	-f
-good	test_rand_single.pl	1246	25	-f -c
-good	test_rand_single.pl	1246	25	-f -e
-good	test_rand_single.pl	1246	25	-f -k
-good	test_rand_single.pl	1246	25	-f -c -e
-good	test_rand_single.pl	1246	25	-f -c -k
-good	test_rand_single.pl	1246	25	-f -e -k
-good	test_rand_single.pl	1246	25	-f -c -e -k
-BAD	test_rand_single.pl	1246	25	-g
-BAD	test_rand_single.pl	1246	25	-g -c
-BAD	test_rand_single.pl	1246	25	-g -e
-BAD	test_rand_single.pl	1246	25	-g -k
-BAD	test_rand_single.pl	1246	25	-g -c -e
-BAD	test_rand_single.pl	1246	25	-g -c -k
-BAD	test_rand_single.pl	1246	25	-g -e -k
-BAD	test_rand_single.pl	1246	25	-g -c -e -k
-good	test_rand_single.pl	1247	30	
-good	test_rand_single.pl	1247	30	-c
-good	test_rand_single.pl	1247	30	-e
-good	test_rand_single.pl	1247	30	-k
-good	test_rand_single.pl	1247	30	-c -e
-good	test_rand_single.pl	1247	30	-c -k
-good	test_rand_single.pl	1247	30	-e -k
-good	test_rand_single.pl	1247	30	-c -e -k
-good	test_rand_single.pl	1247	30	-f
-good	test_rand_single.pl	1247	30	-f -c
-good	test_rand_single.pl	1247	30	-f -e
-good	test_rand_single.pl	1247	30	-f -k
-good	test_rand_single.pl	1247	30	-f -c -e
-good	test_rand_single.pl	1247	30	-f -c -k
-good	test_rand_single.pl	1247	30	-f -e -k
-good	test_rand_single.pl	1247	30	-f -c -e -k
-BAD	test_rand_single.pl	1247	30	-g
-BAD	test_rand_single.pl	1247	30	-g -c
-BAD	test_rand_single.pl	1247	30	-g -e
-BAD	test_rand_single.pl	1247	30	-g -k
-BAD	test_rand_single.pl	1247	30	-g -c -e
-BAD	test_rand_single.pl	1247	30	-g -c -k
-BAD	test_rand_single.pl	1247	30	-g -e -k
-BAD	test_rand_single.pl	1247	30	-g -c -e -k
-good	test_rand_single.pl	1248	28	
-good	test_rand_single.pl	1248	28	-c
-good	test_rand_single.pl	1248	28	-e
-good	test_rand_single.pl	1248	28	-k
-good	test_rand_single.pl	1248	28	-c -e
-good	test_rand_single.pl	1248	28	-c -k
-good	test_rand_single.pl	1248	28	-e -k
-good	test_rand_single.pl	1248	28	-c -e -k
-good	test_rand_single.pl	1248	28	-f
-good	test_rand_single.pl	1248	28	-f -c
-good	test_rand_single.pl	1248	28	-f -e
-good	test_rand_single.pl	1248	28	-f -k
-good	test_rand_single.pl	1248	28	-f -c -e
-good	test_rand_single.pl	1248	28	-f -c -k
-good	test_rand_single.pl	1248	28	-f -e -k
-good	test_rand_single.pl	1248	28	-f -c -e -k
-BAD	test_rand_single.pl	1248	28	-g
-BAD	test_rand_single.pl	1248	28	-g -c
-BAD	test_rand_single.pl	1248	28	-g -e
-BAD	test_rand_single.pl	1248	28	-g -k
-BAD	test_rand_single.pl	1248	28	-g -c -e
-BAD	test_rand_single.pl	1248	28	-g -c -k
-BAD	test_rand_single.pl	1248	28	-g -e -k
-BAD	test_rand_single.pl	1248	28	-g -c -e -k
+good	test_rand_single.pl	5000	13	
+good	test_rand_single.pl	5000	13	-c
+good	test_rand_single.pl	5000	13	-e
+good	test_rand_single.pl	5000	13	-k
+good	test_rand_single.pl	5000	13	-c -e
+good	test_rand_single.pl	5000	13	-c -k
+good	test_rand_single.pl	5000	13	-e -k
+good	test_rand_single.pl	5000	13	-c -e -k
+good	test_rand_single.pl	5000	13	-f
+good	test_rand_single.pl	5000	13	-f -c
+good	test_rand_single.pl	5000	13	-f -e
+good	test_rand_single.pl	5000	13	-f -k
+good	test_rand_single.pl	5000	13	-f -c -e
+good	test_rand_single.pl	5000	13	-f -c -k
+good	test_rand_single.pl	5000	13	-f -e -k
+good	test_rand_single.pl	5000	13	-f -c -e -k
+BAD	test_rand_single.pl	5000	13	-g
+BAD	test_rand_single.pl	5000	13	-g -c
+BAD	test_rand_single.pl	5000	13	-g -e
+BAD	test_rand_single.pl	5000	13	-g -k
+BAD	test_rand_single.pl	5000	13	-g -c -e
+BAD	test_rand_single.pl	5000	13	-g -c -k
+BAD	test_rand_single.pl	5000	13	-g -e -k
+BAD	test_rand_single.pl	5000	13	-g -c -e -k
+good	test_rand_single.pl	5001	37	
+good	test_rand_single.pl	5001	37	-c
+good	test_rand_single.pl	5001	37	-e
+good	test_rand_single.pl	5001	37	-k
+good	test_rand_single.pl	5001	37	-c -e
+good	test_rand_single.pl	5001	37	-c -k
+good	test_rand_single.pl	5001	37	-e -k
+good	test_rand_single.pl	5001	37	-c -e -k
+good	test_rand_single.pl	5001	37	-f
+good	test_rand_single.pl	5001	37	-f -c
+good	test_rand_single.pl	5001	37	-f -e
+good	test_rand_single.pl	5001	37	-f -k
+good	test_rand_single.pl	5001	37	-f -c -e
+good	test_rand_single.pl	5001	37	-f -c -k
+good	test_rand_single.pl	5001	37	-f -e -k
+good	test_rand_single.pl	5001	37	-f -c -e -k
+BAD	test_rand_single.pl	5001	37	-g
+BAD	test_rand_single.pl	5001	37	-g -c
+BAD	test_rand_single.pl	5001	37	-g -e
+BAD	test_rand_single.pl	5001	37	-g -k
+BAD	test_rand_single.pl	5001	37	-g -c -e
+BAD	test_rand_single.pl	5001	37	-g -c -k
+BAD	test_rand_single.pl	5001	37	-g -e -k
+BAD	test_rand_single.pl	5001	37	-g -c -e -k
+good	test_rand_single.pl	5002	19	
+good	test_rand_single.pl	5002	19	-c
+good	test_rand_single.pl	5002	19	-e
+good	test_rand_single.pl	5002	19	-k
+good	test_rand_single.pl	5002	19	-c -e
+good	test_rand_single.pl	5002	19	-c -k
+good	test_rand_single.pl	5002	19	-e -k
+good	test_rand_single.pl	5002	19	-c -e -k
+good	test_rand_single.pl	5002	19	-f
+good	test_rand_single.pl	5002	19	-f -c
+good	test_rand_single.pl	5002	19	-f -e
+good	test_rand_single.pl	5002	19	-f -k
+good	test_rand_single.pl	5002	19	-f -c -e
+good	test_rand_single.pl	5002	19	-f -c -k
+good	test_rand_single.pl	5002	19	-f -e -k
+good	test_rand_single.pl	5002	19	-f -c -e -k
+BAD	test_rand_single.pl	5002	19	-g
+BAD	test_rand_single.pl	5002	19	-g -c
+BAD	test_rand_single.pl	5002	19	-g -e
+BAD	test_rand_single.pl	5002	19	-g -k
+BAD	test_rand_single.pl	5002	19	-g -c -e
+BAD	test_rand_single.pl	5002	19	-g -c -k
+BAD	test_rand_single.pl	5002	19	-g -e -k
+BAD	test_rand_single.pl	5002	19	-g -c -e -k
+good	test_rand_single.pl	5003	26	
+good	test_rand_single.pl	5003	26	-c
+good	test_rand_single.pl	5003	26	-e
+good	test_rand_single.pl	5003	26	-k
+good	test_rand_single.pl	5003	26	-c -e
+good	test_rand_single.pl	5003	26	-c -k
+good	test_rand_single.pl	5003	26	-e -k
+good	test_rand_single.pl	5003	26	-c -e -k
+good	test_rand_single.pl	5003	26	-f
+good	test_rand_single.pl	5003	26	-f -c
+good	test_rand_single.pl	5003	26	-f -e
+good	test_rand_single.pl	5003	26	-f -k
+good	test_rand_single.pl	5003	26	-f -c -e
+good	test_rand_single.pl	5003	26	-f -c -k
+good	test_rand_single.pl	5003	26	-f -e -k
+good	test_rand_single.pl	5003	26	-f -c -e -k
+BAD	test_rand_single.pl	5003	26	-g
+BAD	test_rand_single.pl	5003	26	-g -c
+BAD	test_rand_single.pl	5003	26	-g -e
+BAD	test_rand_single.pl	5003	26	-g -k
+BAD	test_rand_single.pl	5003	26	-g -c -e
+BAD	test_rand_single.pl	5003	26	-g -c -k
+BAD	test_rand_single.pl	5003	26	-g -e -k
+BAD	test_rand_single.pl	5003	26	-g -c -e -k
+good	test_rand_single.pl	5004	28	
+good	test_rand_single.pl	5004	28	-c
+good	test_rand_single.pl	5004	28	-e
+good	test_rand_single.pl	5004	28	-k
+good	test_rand_single.pl	5004	28	-c -e
+good	test_rand_single.pl	5004	28	-c -k
+good	test_rand_single.pl	5004	28	-e -k
+good	test_rand_single.pl	5004	28	-c -e -k
+good	test_rand_single.pl	5004	28	-f
+good	test_rand_single.pl	5004	28	-f -c
+good	test_rand_single.pl	5004	28	-f -e
+good	test_rand_single.pl	5004	28	-f -k
+good	test_rand_single.pl	5004	28	-f -c -e
+good	test_rand_single.pl	5004	28	-f -c -k
+good	test_rand_single.pl	5004	28	-f -e -k
+good	test_rand_single.pl	5004	28	-f -c -e -k
+BAD	test_rand_single.pl	5004	28	-g
+BAD	test_rand_single.pl	5004	28	-g -c
+BAD	test_rand_single.pl	5004	28	-g -e
+BAD	test_rand_single.pl	5004	28	-g -k
+BAD	test_rand_single.pl	5004	28	-g -c -e
+BAD	test_rand_single.pl	5004	28	-g -c -k
+BAD	test_rand_single.pl	5004	28	-g -e -k
+BAD	test_rand_single.pl	5004	28	-g -c -e -k
+good	test_rand_single.pl	5005	33	
+good	test_rand_single.pl	5005	33	-c
+good	test_rand_single.pl	5005	33	-e
+good	test_rand_single.pl	5005	33	-k
+good	test_rand_single.pl	5005	33	-c -e
+good	test_rand_single.pl	5005	33	-c -k
+good	test_rand_single.pl	5005	33	-e -k
+good	test_rand_single.pl	5005	33	-c -e -k
+good	test_rand_single.pl	5005	33	-f
+good	test_rand_single.pl	5005	33	-f -c
+good	test_rand_single.pl	5005	33	-f -e
+good	test_rand_single.pl	5005	33	-f -k
+good	test_rand_single.pl	5005	33	-f -c -e
+good	test_rand_single.pl	5005	33	-f -c -k
+good	test_rand_single.pl	5005	33	-f -e -k
+good	test_rand_single.pl	5005	33	-f -c -e -k
+BAD	test_rand_single.pl	5005	33	-g
+BAD	test_rand_single.pl	5005	33	-g -c
+BAD	test_rand_single.pl	5005	33	-g -e
+BAD	test_rand_single.pl	5005	33	-g -k
+BAD	test_rand_single.pl	5005	33	-g -c -e
+BAD	test_rand_single.pl	5005	33	-g -c -k
+BAD	test_rand_single.pl	5005	33	-g -e -k
+BAD	test_rand_single.pl	5005	33	-g -c -e -k
+good	test_rand_single.pl	5006	35	
+good	test_rand_single.pl	5006	35	-c
+good	test_rand_single.pl	5006	35	-e
+good	test_rand_single.pl	5006	35	-k
+good	test_rand_single.pl	5006	35	-c -e
+good	test_rand_single.pl	5006	35	-c -k
+good	test_rand_single.pl	5006	35	-e -k
+good	test_rand_single.pl	5006	35	-c -e -k
+good	test_rand_single.pl	5006	35	-f
+good	test_rand_single.pl	5006	35	-f -c
+good	test_rand_single.pl	5006	35	-f -e
+good	test_rand_single.pl	5006	35	-f -k
+good	test_rand_single.pl	5006	35	-f -c -e
+good	test_rand_single.pl	5006	35	-f -c -k
+good	test_rand_single.pl	5006	35	-f -e -k
+good	test_rand_single.pl	5006	35	-f -c -e -k
+BAD	test_rand_single.pl	5006	35	-g
+BAD	test_rand_single.pl	5006	35	-g -c
+BAD	test_rand_single.pl	5006	35	-g -e
+BAD	test_rand_single.pl	5006	35	-g -k
+BAD	test_rand_single.pl	5006	35	-g -c -e
+BAD	test_rand_single.pl	5006	35	-g -c -k
+BAD	test_rand_single.pl	5006	35	-g -e -k
+BAD	test_rand_single.pl	5006	35	-g -c -e -k
+good	test_rand_single.pl	5007	37	
+good	test_rand_single.pl	5007	37	-c
+good	test_rand_single.pl	5007	37	-e
+good	test_rand_single.pl	5007	37	-k
+good	test_rand_single.pl	5007	37	-c -e
+good	test_rand_single.pl	5007	37	-c -k
+good	test_rand_single.pl	5007	37	-e -k
+good	test_rand_single.pl	5007	37	-c -e -k
+good	test_rand_single.pl	5007	37	-f
+good	test_rand_single.pl	5007	37	-f -c
+good	test_rand_single.pl	5007	37	-f -e
+good	test_rand_single.pl	5007	37	-f -k
+good	test_rand_single.pl	5007	37	-f -c -e
+good	test_rand_single.pl	5007	37	-f -c -k
+good	test_rand_single.pl	5007	37	-f -e -k
+good	test_rand_single.pl	5007	37	-f -c -e -k
+BAD	test_rand_single.pl	5007	37	-g
+BAD	test_rand_single.pl	5007	37	-g -c
+BAD	test_rand_single.pl	5007	37	-g -e
+BAD	test_rand_single.pl	5007	37	-g -k
+BAD	test_rand_single.pl	5007	37	-g -c -e
+BAD	test_rand_single.pl	5007	37	-g -c -k
+BAD	test_rand_single.pl	5007	37	-g -e -k
+BAD	test_rand_single.pl	5007	37	-g -c -e -k
+good	test_rand_single.pl	5008	43	
+good	test_rand_single.pl	5008	43	-c
+good	test_rand_single.pl	5008	43	-e
+good	test_rand_single.pl	5008	43	-k
+good	test_rand_single.pl	5008	43	-c -e
+good	test_rand_single.pl	5008	43	-c -k
+good	test_rand_single.pl	5008	43	-e -k
+good	test_rand_single.pl	5008	43	-c -e -k
+good	test_rand_single.pl	5008	43	-f
+good	test_rand_single.pl	5008	43	-f -c
+good	test_rand_single.pl	5008	43	-f -e
+good	test_rand_single.pl	5008	43	-f -k
+good	test_rand_single.pl	5008	43	-f -c -e
+good	test_rand_single.pl	5008	43	-f -c -k
+good	test_rand_single.pl	5008	43	-f -e -k
+good	test_rand_single.pl	5008	43	-f -c -e -k
+BAD	test_rand_single.pl	5008	43	-g
+BAD	test_rand_single.pl	5008	43	-g -c
+BAD	test_rand_single.pl	5008	43	-g -e
+BAD	test_rand_single.pl	5008	43	-g -k
+BAD	test_rand_single.pl	5008	43	-g -c -e
+BAD	test_rand_single.pl	5008	43	-g -c -k
+BAD	test_rand_single.pl	5008	43	-g -e -k
+BAD	test_rand_single.pl	5008	43	-g -c -e -k
+good	test_rand_single.pl	5009	34	
+good	test_rand_single.pl	5009	34	-c
+good	test_rand_single.pl	5009	34	-e
+good	test_rand_single.pl	5009	34	-k
+good	test_rand_single.pl	5009	34	-c -e
+good	test_rand_single.pl	5009	34	-c -k
+good	test_rand_single.pl	5009	34	-e -k
+good	test_rand_single.pl	5009	34	-c -e -k
+good	test_rand_single.pl	5009	34	-f
+good	test_rand_single.pl	5009	34	-f -c
+good	test_rand_single.pl	5009	34	-f -e
+good	test_rand_single.pl	5009	34	-f -k
+good	test_rand_single.pl	5009	34	-f -c -e
+good	test_rand_single.pl	5009	34	-f -c -k
+good	test_rand_single.pl	5009	34	-f -e -k
+good	test_rand_single.pl	5009	34	-f -c -e -k
+BAD	test_rand_single.pl	5009	34	-g
+BAD	test_rand_single.pl	5009	34	-g -c
+BAD	test_rand_single.pl	5009	34	-g -e
+BAD	test_rand_single.pl	5009	34	-g -k
+BAD	test_rand_single.pl	5009	34	-g -c -e
+BAD	test_rand_single.pl	5009	34	-g -c -k
+BAD	test_rand_single.pl	5009	34	-g -e -k
+BAD	test_rand_single.pl	5009	34	-g -c -e -k
+good	test_rand_single.pl	5010	17	
+good	test_rand_single.pl	5010	17	-c
+good	test_rand_single.pl	5010	17	-e
+good	test_rand_single.pl	5010	17	-k
+good	test_rand_single.pl	5010	17	-c -e
+good	test_rand_single.pl	5010	17	-c -k
+good	test_rand_single.pl	5010	17	-e -k
+good	test_rand_single.pl	5010	17	-c -e -k
+good	test_rand_single.pl	5010	17	-f
+good	test_rand_single.pl	5010	17	-f -c
+good	test_rand_single.pl	5010	17	-f -e
+good	test_rand_single.pl	5010	17	-f -k
+good	test_rand_single.pl	5010	17	-f -c -e
+good	test_rand_single.pl	5010	17	-f -c -k
+good	test_rand_single.pl	5010	17	-f -e -k
+good	test_rand_single.pl	5010	17	-f -c -e -k
+BAD	test_rand_single.pl	5010	17	-g
+BAD	test_rand_single.pl	5010	17	-g -c
+BAD	test_rand_single.pl	5010	17	-g -e
+BAD	test_rand_single.pl	5010	17	-g -k
+BAD	test_rand_single.pl	5010	17	-g -c -e
+BAD	test_rand_single.pl	5010	17	-g -c -k
+BAD	test_rand_single.pl	5010	17	-g -e -k
+BAD	test_rand_single.pl	5010	17	-g -c -e -k
+good	test_rand_single.pl	5011	25	
+good	test_rand_single.pl	5011	25	-c
+good	test_rand_single.pl	5011	25	-e
+good	test_rand_single.pl	5011	25	-k
+good	test_rand_single.pl	5011	25	-c -e
+good	test_rand_single.pl	5011	25	-c -k
+good	test_rand_single.pl	5011	25	-e -k
+good	test_rand_single.pl	5011	25	-c -e -k
+good	test_rand_single.pl	5011	25	-f
+good	test_rand_single.pl	5011	25	-f -c
+good	test_rand_single.pl	5011	25	-f -e
+good	test_rand_single.pl	5011	25	-f -k
+good	test_rand_single.pl	5011	25	-f -c -e
+good	test_rand_single.pl	5011	25	-f -c -k
+good	test_rand_single.pl	5011	25	-f -e -k
+good	test_rand_single.pl	5011	25	-f -c -e -k
+BAD	test_rand_single.pl	5011	25	-g
+BAD	test_rand_single.pl	5011	25	-g -c
+BAD	test_rand_single.pl	5011	25	-g -e
+BAD	test_rand_single.pl	5011	25	-g -k
+BAD	test_rand_single.pl	5011	25	-g -c -e
+BAD	test_rand_single.pl	5011	25	-g -c -k
+BAD	test_rand_single.pl	5011	25	-g -e -k
+BAD	test_rand_single.pl	5011	25	-g -c -e -k
+good	test_rand_single.pl	5012	46	
+good	test_rand_single.pl	5012	46	-c
+good	test_rand_single.pl	5012	46	-e
+good	test_rand_single.pl	5012	46	-k
+good	test_rand_single.pl	5012	46	-c -e
+good	test_rand_single.pl	5012	46	-c -k
+good	test_rand_single.pl	5012	46	-e -k
+good	test_rand_single.pl	5012	46	-c -e -k
+good	test_rand_single.pl	5012	46	-f
+good	test_rand_single.pl	5012	46	-f -c
+good	test_rand_single.pl	5012	46	-f -e
+good	test_rand_single.pl	5012	46	-f -k
+good	test_rand_single.pl	5012	46	-f -c -e
+good	test_rand_single.pl	5012	46	-f -c -k
+good	test_rand_single.pl	5012	46	-f -e -k
+good	test_rand_single.pl	5012	46	-f -c -e -k
+BAD	test_rand_single.pl	5012	46	-g
+BAD	test_rand_single.pl	5012	46	-g -c
+BAD	test_rand_single.pl	5012	46	-g -e
+BAD	test_rand_single.pl	5012	46	-g -k
+BAD	test_rand_single.pl	5012	46	-g -c -e
+BAD	test_rand_single.pl	5012	46	-g -c -k
+BAD	test_rand_single.pl	5012	46	-g -e -k
+BAD	test_rand_single.pl	5012	46	-g -c -e -k
+good	test_rand_single.pl	5013	50	
+good	test_rand_single.pl	5013	50	-c
+good	test_rand_single.pl	5013	50	-e
+good	test_rand_single.pl	5013	50	-k
+good	test_rand_single.pl	5013	50	-c -e
+good	test_rand_single.pl	5013	50	-c -k
+good	test_rand_single.pl	5013	50	-e -k
+good	test_rand_single.pl	5013	50	-c -e -k
+good	test_rand_single.pl	5013	50	-f
+good	test_rand_single.pl	5013	50	-f -c
+good	test_rand_single.pl	5013	50	-f -e
+good	test_rand_single.pl	5013	50	-f -k
+good	test_rand_single.pl	5013	50	-f -c -e
+good	test_rand_single.pl	5013	50	-f -c -k
+good	test_rand_single.pl	5013	50	-f -e -k
+good	test_rand_single.pl	5013	50	-f -c -e -k
+BAD	test_rand_single.pl	5013	50	-g
+BAD	test_rand_single.pl	5013	50	-g -c
+BAD	test_rand_single.pl	5013	50	-g -e
+BAD	test_rand_single.pl	5013	50	-g -k
+BAD	test_rand_single.pl	5013	50	-g -c -e
+BAD	test_rand_single.pl	5013	50	-g -c -k
+BAD	test_rand_single.pl	5013	50	-g -e -k
+BAD	test_rand_single.pl	5013	50	-g -c -e -k
+good	test_rand_single.pl	5014	13	
+good	test_rand_single.pl	5014	13	-c
+good	test_rand_single.pl	5014	13	-e
+good	test_rand_single.pl	5014	13	-k
+good	test_rand_single.pl	5014	13	-c -e
+good	test_rand_single.pl	5014	13	-c -k
+good	test_rand_single.pl	5014	13	-e -k
+good	test_rand_single.pl	5014	13	-c -e -k
+good	test_rand_single.pl	5014	13	-f
+good	test_rand_single.pl	5014	13	-f -c
+good	test_rand_single.pl	5014	13	-f -e
+good	test_rand_single.pl	5014	13	-f -k
+good	test_rand_single.pl	5014	13	-f -c -e
+good	test_rand_single.pl	5014	13	-f -c -k
+good	test_rand_single.pl	5014	13	-f -e -k
+good	test_rand_single.pl	5014	13	-f -c -e -k
+BAD	test_rand_single.pl	5014	13	-g
+BAD	test_rand_single.pl	5014	13	-g -c
+BAD	test_rand_single.pl	5014	13	-g -e
+BAD	test_rand_single.pl	5014	13	-g -k
+BAD	test_rand_single.pl	5014	13	-g -c -e
+BAD	test_rand_single.pl	5014	13	-g -c -k
+BAD	test_rand_single.pl	5014	13	-g -e -k
+BAD	test_rand_single.pl	5014	13	-g -c -e -k
+good	test_rand_single.pl	5015	33	
+good	test_rand_single.pl	5015	33	-c
+good	test_rand_single.pl	5015	33	-e
+good	test_rand_single.pl	5015	33	-k
+good	test_rand_single.pl	5015	33	-c -e
+good	test_rand_single.pl	5015	33	-c -k
+good	test_rand_single.pl	5015	33	-e -k
+good	test_rand_single.pl	5015	33	-c -e -k
+good	test_rand_single.pl	5015	33	-f
+good	test_rand_single.pl	5015	33	-f -c
+good	test_rand_single.pl	5015	33	-f -e
+good	test_rand_single.pl	5015	33	-f -k
+good	test_rand_single.pl	5015	33	-f -c -e
+good	test_rand_single.pl	5015	33	-f -c -k
+good	test_rand_single.pl	5015	33	-f -e -k
+good	test_rand_single.pl	5015	33	-f -c -e -k
+BAD	test_rand_single.pl	5015	33	-g
+BAD	test_rand_single.pl	5015	33	-g -c
+BAD	test_rand_single.pl	5015	33	-g -e
+BAD	test_rand_single.pl	5015	33	-g -k
+BAD	test_rand_single.pl	5015	33	-g -c -e
+BAD	test_rand_single.pl	5015	33	-g -c -k
+BAD	test_rand_single.pl	5015	33	-g -e -k
+BAD	test_rand_single.pl	5015	33	-g -c -e -k
+good	test_rand_single.pl	5016	47	
+good	test_rand_single.pl	5016	47	-c
+good	test_rand_single.pl	5016	47	-e
+good	test_rand_single.pl	5016	47	-k
+good	test_rand_single.pl	5016	47	-c -e
+good	test_rand_single.pl	5016	47	-c -k
+good	test_rand_single.pl	5016	47	-e -k
+good	test_rand_single.pl	5016	47	-c -e -k
+good	test_rand_single.pl	5016	47	-f
+good	test_rand_single.pl	5016	47	-f -c
+good	test_rand_single.pl	5016	47	-f -e
+good	test_rand_single.pl	5016	47	-f -k
+good	test_rand_single.pl	5016	47	-f -c -e
+good	test_rand_single.pl	5016	47	-f -c -k
+good	test_rand_single.pl	5016	47	-f -e -k
+good	test_rand_single.pl	5016	47	-f -c -e -k
+BAD	test_rand_single.pl	5016	47	-g
+BAD	test_rand_single.pl	5016	47	-g -c
+BAD	test_rand_single.pl	5016	47	-g -e
+BAD	test_rand_single.pl	5016	47	-g -k
+BAD	test_rand_single.pl	5016	47	-g -c -e
+BAD	test_rand_single.pl	5016	47	-g -c -k
+BAD	test_rand_single.pl	5016	47	-g -e -k
+BAD	test_rand_single.pl	5016	47	-g -c -e -k
+good	test_rand_single.pl	5017	31	
+good	test_rand_single.pl	5017	31	-c
+good	test_rand_single.pl	5017	31	-e
+good	test_rand_single.pl	5017	31	-k
+good	test_rand_single.pl	5017	31	-c -e
+good	test_rand_single.pl	5017	31	-c -k
+good	test_rand_single.pl	5017	31	-e -k
+good	test_rand_single.pl	5017	31	-c -e -k
+good	test_rand_single.pl	5017	31	-f
+good	test_rand_single.pl	5017	31	-f -c
+good	test_rand_single.pl	5017	31	-f -e
+good	test_rand_single.pl	5017	31	-f -k
+good	test_rand_single.pl	5017	31	-f -c -e
+good	test_rand_single.pl	5017	31	-f -c -k
+good	test_rand_single.pl	5017	31	-f -e -k
+good	test_rand_single.pl	5017	31	-f -c -e -k
+BAD	test_rand_single.pl	5017	31	-g
+BAD	test_rand_single.pl	5017	31	-g -c
+BAD	test_rand_single.pl	5017	31	-g -e
+BAD	test_rand_single.pl	5017	31	-g -k
+BAD	test_rand_single.pl	5017	31	-g -c -e
+BAD	test_rand_single.pl	5017	31	-g -c -k
+BAD	test_rand_single.pl	5017	31	-g -e -k
+BAD	test_rand_single.pl	5017	31	-g -c -e -k
+good	test_rand_single.pl	5018	29	
+good	test_rand_single.pl	5018	29	-c
+good	test_rand_single.pl	5018	29	-e
+good	test_rand_single.pl	5018	29	-k
+good	test_rand_single.pl	5018	29	-c -e
+good	test_rand_single.pl	5018	29	-c -k
+good	test_rand_single.pl	5018	29	-e -k
+good	test_rand_single.pl	5018	29	-c -e -k
+good	test_rand_single.pl	5018	29	-f
+good	test_rand_single.pl	5018	29	-f -c
+good	test_rand_single.pl	5018	29	-f -e
+good	test_rand_single.pl	5018	29	-f -k
+good	test_rand_single.pl	5018	29	-f -c -e
+good	test_rand_single.pl	5018	29	-f -c -k
+good	test_rand_single.pl	5018	29	-f -e -k
+good	test_rand_single.pl	5018	29	-f -c -e -k
+BAD	test_rand_single.pl	5018	29	-g
+BAD	test_rand_single.pl	5018	29	-g -c
+BAD	test_rand_single.pl	5018	29	-g -e
+BAD	test_rand_single.pl	5018	29	-g -k
+BAD	test_rand_single.pl	5018	29	-g -c -e
+BAD	test_rand_single.pl	5018	29	-g -c -k
+BAD	test_rand_single.pl	5018	29	-g -e -k
+BAD	test_rand_single.pl	5018	29	-g -c -e -k
+good	test_rand_single.pl	5019	24	
+good	test_rand_single.pl	5019	24	-c
+good	test_rand_single.pl	5019	24	-e
+good	test_rand_single.pl	5019	24	-k
+good	test_rand_single.pl	5019	24	-c -e
+good	test_rand_single.pl	5019	24	-c -k
+good	test_rand_single.pl	5019	24	-e -k
+good	test_rand_single.pl	5019	24	-c -e -k
+good	test_rand_single.pl	5019	24	-f
+good	test_rand_single.pl	5019	24	-f -c
+good	test_rand_single.pl	5019	24	-f -e
+good	test_rand_single.pl	5019	24	-f -k
+good	test_rand_single.pl	5019	24	-f -c -e
+good	test_rand_single.pl	5019	24	-f -c -k
+good	test_rand_single.pl	5019	24	-f -e -k
+good	test_rand_single.pl	5019	24	-f -c -e -k
+BAD	test_rand_single.pl	5019	24	-g
+BAD	test_rand_single.pl	5019	24	-g -c
+BAD	test_rand_single.pl	5019	24	-g -e
+BAD	test_rand_single.pl	5019	24	-g -k
+BAD	test_rand_single.pl	5019	24	-g -c -e
+BAD	test_rand_single.pl	5019	24	-g -c -k
+BAD	test_rand_single.pl	5019	24	-g -e -k
+BAD	test_rand_single.pl	5019	24	-g -c -e -k

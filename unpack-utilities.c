@@ -237,5 +237,32 @@ void join_float_array_three_stream(uint8_t* input_frac,
   // and one with sign data, into one output stream of floating point data
   // Output bytes are in little-endian order
 
+  size_t num_floats = input_len_bytes_frac / 3;
+
+  for (size_t i = 0; i < num_floats; i++) {
+    uint8_t frac_b0 = input_frac[i * 3];
+    uint8_t frac_b1 = input_frac[i * 3 + 1];
+    uint8_t frac_b2 = input_frac[i * 3 + 2];
+
+    uint32_t fraction = ((uint32_t)frac_b2 << 16) | 
+                        ((uint32_t)frac_b1 << 8) | 
+                        (uint32_t)frac_b0;
+
+    // extract exp
+    uint32_t exponent = input_exp[i];
+
+    // TODO: extract sign bit, not sure if this is right prolly need some sort of bitshift
+    uint32_t sign = input_sign[i] & 0x1;
+
+    // put into 
+    uint32_t float_bits = (sign << 31) | (exponent << 23) | fraction;
+
+    // Write little-endian to output
+    output_data[i * 4] = float_bits & 0xFF;
+    output_data[i * 4 + 1] = (float_bits >> 8) & 0xFF;
+    output_data[i * 4 + 2] = (float_bits >> 16) & 0xFF;
+    output_data[i * 4 + 3] = (float_bits >> 24) & 0xFF;
+
+  }
 }
 
